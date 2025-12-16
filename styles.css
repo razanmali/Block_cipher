@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1e1e2f, #23233b 40%, #181824);
+    font-family: "Segoe UI", sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+}
+
+.container h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #8cc6ff;
+    text-shadow: 0 0 8px rgba(140,198,255,0.7);
+    animation: glowText 2.5s infinite alternate;
+}
+
+@keyframes glowText {
+    from { text-shadow: 0 0 5px #8cc6ff; }
+    to   { text-shadow: 0 0 15px #4fa3ff; }
+}
+
+.container {
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+    animation: cardFade 0.8s ease-out;
+}
+
+@keyframes cardFade {
+    from { opacity: 0; transform: scale(0.95); }
+    to   { opacity: 1; transform: scale(1); }
+}
+ 
+label {
+    display: block;
+    font-size: 16px;
+    margin: 16px 0 6px;
+    color: #aad0ff;
+    text-align: left;
+}
+
+textarea,
+input#keyInput {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.2);
+    font-size: 16px;
+    resize: none;
+    transition: 0.3s;
+}
+textarea {
+    height: 120px;
+}
+
+textarea:focus,
+input#keyInput:focus {
+    outline: none;
+    box-shadow: 0 0 10px #4fa3ff;
+    border-color: #4fa3ff;
+}
+
+
+.buttons {
+    margin: 22px 0;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+button {
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    transition: 0.25s ease-out;
+    box-shadow: 0 0 12px rgba(0,0,0,0.4);
+}
+
+
+button:first-child {
+    background: #357aff;
+}
+
+button:last-child {
+    background: #30c768;
+}
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    filter: brightness(1.1);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+#outputText {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    font-size: 17px;
+    min-height: 40px;
+    animation: fadeSlide 0.4s ease-out;
+}
+
+@keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+#status {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #cfe4ff;
+}

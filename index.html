@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RC5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>RC5 ECB</h1>
+
+    <label>Введите ключ:</label>
+    <input id="keyInput" type="text" >
+
+    <label>Введите текст:</label>
+    <textarea id="inputText" ></textarea>
+
+    <div class="buttons">
+        <button onclick="encrypt()">Зашифровать</button>
+        <button onclick="decrypt()">Расшифровать</button>
+    </div>
+
+    
+    <textarea id="outputText" readonly></textarea>
+
+    <div id="ivOutput"></div>
+    <div id="status"></div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
